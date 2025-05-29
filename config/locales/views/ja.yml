@@ -15,7 +15,7 @@ ja:
       password_forget: パスワードをお忘れの方はこちら
     create:
       success: ログインしました
-      failure: ログイン失敗しました
+      failure: ログインに失敗しました
     destroy:
       success: ログアウトしました
   users:
