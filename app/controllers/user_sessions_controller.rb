@@ -7,14 +7,16 @@ class UserSessionsController < ApplicationController
     @user = login(params[:email], params[:password])
 
     if @user
-      redirect_to root_path
+      flash[:success] = t('user_sessions.create.success')
+      redirect_to root_path, success:
     else
-      render :new
+      flash[:danger] = t('user_sessions.create.failure')
+      render :new, status: :unprocessable_entity
     end
   end
 
   def destroy
-    logout
+    flash[:success] = t('user_sessions.destroy.success')
     redirect_to root_path, status: :see_other
   end
 end
