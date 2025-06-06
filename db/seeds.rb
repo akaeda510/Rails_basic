@@ -17,5 +17,5 @@ user_ids = User.ids
 
 20.times do |index|
   user = User.find(user_ids.sample)
-  user.boards.create!(title: "タイトル#{index}", body: "本文#{index}")
+  user.boards.create!(title: "タイトル#{index}", body: "文章#{index}")
 end
