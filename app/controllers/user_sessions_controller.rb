@@ -16,6 +16,7 @@ class UserSessionsController < ApplicationController
   end
 
   def destroy
+    reset_session
     flash[:success] = t('user_sessions.destroy.success')
     redirect_to root_path, status: :see_other
   end
