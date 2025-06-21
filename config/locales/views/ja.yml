@@ -1,5 +1,7 @@
 ja:
   defaults:
+    create: 作成
+    delete_confirm: 消去しますか？
     post: 投稿
     flash_message:
       created: "%{item}を作成しました"
@@ -46,3 +48,5 @@ ja:
       title: 掲示板詳細
     index:
       title: 掲示板一覧
+    edit:
+      title: 掲示板編集

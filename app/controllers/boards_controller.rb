@@ -23,6 +23,27 @@ class BoardsController < ApplicationController
     @comments = @board.comments.includes(:user).order(created_at: :desc)
   end
 
+  def edit
+    @board = current_user.boards.find(params[:id])
+  end
+
+  def updata
+    @board = Board.find(params[:id])
+    if @board.updata(:user_id)
+      redirect_to board_path(@board), success: t('defaults.flash_message.updated', item: Board.model_name.human)
+    else
+      flash.now[:danger] = t('defaults.flash_message.not_updated', item: Board.model_name.human)
+      render :edit, status: unprocessable_entity
+    end
+  end
+
+  def delete
+    @board = Board.destroy!
+    board.destroy!
+    redirect_to board_path, success: t('defaults.flash_message.deleted', item: Board.model_name.human)
+  end
+
+
   private
 
   def board_params
