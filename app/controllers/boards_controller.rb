@@ -27,9 +27,9 @@ class BoardsController < ApplicationController
     @board = current_user.boards.find(params[:id])
   end
 
-  def updata
+  def update
     @board = Board.find(params[:id])
-    if @board.updata(:user_id)
+    if @board.update(board_params)
       redirect_to board_path(@board), success: t('defaults.flash_message.updated', item: Board.model_name.human)
     else
       flash.now[:danger] = t('defaults.flash_message.not_updated', item: Board.model_name.human)
@@ -37,12 +37,11 @@ class BoardsController < ApplicationController
     end
   end
 
-  def delete
-    @board = Board.destroy!
+  def destroy
+    board = current_user.boards.find(params[:id])
     board.destroy!
-    redirect_to board_path, success: t('defaults.flash_message.deleted', item: Board.model_name.human)
+    redirect_to boards_path, success: t('defaults.flash_message.deleted', item: Board.model_name.human)
   end
-
 
   private
 
