@@ -1,13 +1,13 @@
 ja:
   defaults:
     create: 作成
-    delete_confirm: 消去しますか？
+    delete_confirm: 削除しますか？
     post: 投稿
     flash_message:
       created: "%{item}を作成しました"
       not_created: "%{item}を作成出来ませんでした"
       updated: "%{item}を更新しました"
-      notupdated: "%{item}を更新できませんでした"
+      notupdated: "%{item}を更新出来ませんでした"
       deleted: "%{item}を削除しました"
       require_login: ログインしてください
   helpers:
