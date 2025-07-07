@@ -82,3 +82,6 @@ group :test do
   gem "selenium-webdriver"
   gem "webdrivers"
 end
+
+gem 'kaminari', '1.2.2'
+gem 'bootstrap5-kaminari-views'
