@@ -3,6 +3,7 @@ ja:
     create: 作成
     delete_confirm: 削除しますか？
     post: 投稿
+    search_word: 検索ワード
     flash_message:
       created: "%{item}を作成しました"
       not_created: "%{item}を作成出来ませんでした"
