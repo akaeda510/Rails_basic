@@ -5,6 +5,7 @@ Rails.application.routes.draw do
   # root "articles#index"
 root 'static_pages#top'
 resources :users, only: %i[new create]
+resource :profile, only: %i[show edit update]
 resources :boards, only: %i[index new create show edit destroy update] do
   resources :comments, only: %i[create edit destroy], shallow: true
   collection do
