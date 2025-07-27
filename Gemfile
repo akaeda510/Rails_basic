@@ -63,6 +63,7 @@ group :development, :test do
   gem "rspec_junit_formatter"
   gem 'bootstrap'
   gem 'turbo-rails', '1.1.1'
+  gem 'letter_opener_web', '2.0.0'
 end
 
 group :development do
