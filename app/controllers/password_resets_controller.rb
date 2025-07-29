@@ -22,7 +22,6 @@ class PasswordResetsController < ApplicationController
     @user = User.load_from_reset_password_token(params[:id])
 
     return not_authenticated if @user.blank?
-  end
 
     @user.password_confirmation = params[:user][:password_confirmation]
 
