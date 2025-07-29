@@ -14,8 +14,9 @@ class PasswordResetsController < ApplicationController
     @token = params[:id]
     @user = User.load_from_reset_password_token(params[:id])
 
-    return if @user.blank?
+    if @user.blank?
       not_authenticated
+      return
     end
   end
 
@@ -23,8 +24,9 @@ class PasswordResetsController < ApplicationController
     @token = params[:id]
     @user = User.load_from_reset_password_token(params[:id])
 
-    return if @user.blank?
+    if @user.blank?
       not_authenticated
+      return
     end
 
     @user.password_confirmation = params[:user][:password_confirmation]
@@ -33,7 +35,7 @@ class PasswordResetsController < ApplicationController
       flash[:success] = t('password_resets.update.success')
       redirect_to login_path
     else
-      render action: 'edit'
+      render action: :edit
     end
   end
 end
