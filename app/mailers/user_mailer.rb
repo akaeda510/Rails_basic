@@ -1,5 +1,4 @@
 class UserMailer < ApplicationMailer
-
   # Subject can be set in your I18n file at config/locales/en.yml
   # with the following lookup:
   #
@@ -11,6 +10,6 @@ class UserMailer < ApplicationMailer
     @user = User.find(user.id)
     @url = edit_password_reset_url(@user.reset_password_token)
 
-    mail(:to => user.email, :subject => 'パスワードリセット')
+    mail(to: user.email, subject: t('password_resets.edit.title'))
   end
 end
