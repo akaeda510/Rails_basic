@@ -14,6 +14,8 @@ class User < ApplicationRecord
   has_many :bookmark_boards, through: :bookmarks, source: :board
   mount_uploader :avatar, AvatarUploader
 
+  enum role: { general: 0, admin: 1 }
+
   def own?(object)
     id == object.user_id
   end

@@ -25,6 +25,10 @@
   resolved "https://registry.npmjs.org/@rails/actioncable/-/actioncable-7.0.3.tgz"
   integrity sha512-Iefl21FZD+ck1di6xSHMYzSzRiNJTHV4NrAzCfDfqc/wPz4xncrP8f2/fJ+2jzwKIaDn76UVMsALh7R5OzsF8Q==
 
+"admin_teq@git+https://github.com/runteq/AdminTEQ.git#main":
+  version "0.0.0"
+  resolved "git+https://github.com/runteq/AdminTEQ.git#90c5e7c243e2be2f49abf9adbb7b00c296fe0bb4"
+
 anymatch@~3.1.2:
   version "3.1.2"
   resolved "https://registry.npmjs.org/anymatch/-/anymatch-3.1.2.tgz"
