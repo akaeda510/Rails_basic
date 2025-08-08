@@ -65,6 +65,7 @@ group :development, :test do
   gem 'turbo-rails', '1.1.1'
   gem 'letter_opener_web', '2.0.0'
   gem 'config', '4.0.0'
+  gem 'enum_help', '0.0.19'
 end
 
 group :development do
