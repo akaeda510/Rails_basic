@@ -4,7 +4,7 @@ module ApplicationHelper
     title.present? ? "#{title} | #{base_title}" : base_title
   end
 
-    def active_if(path)
+  def active_if(path)
     path == controller_path ? 'active' : ''
   end
 end
