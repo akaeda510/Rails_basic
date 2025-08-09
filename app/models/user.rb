@@ -17,7 +17,7 @@ class User < ApplicationRecord
   enum role: { general: 0, admin: 1 }
 
 def full_name
-  "#{first_name} #{last_name}"
+  "#{last_name} #{first_name}"
 end
 
   def own?(object)

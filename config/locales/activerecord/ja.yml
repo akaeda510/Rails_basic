@@ -22,9 +22,9 @@ ja:
       comment:
         body: コメント
   attributes:
-    id: id
+    id: ID
     created_at: 作成日時
-    update: 更新日時
+    updated_at: 更新日時
   enums:
     user:
       role:
